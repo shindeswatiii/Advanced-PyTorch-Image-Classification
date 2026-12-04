@@ -47,5 +47,4 @@ CIFAR-10 image classification dataset.
 - FastAPI deployment
 - ONNX export
 
-## Author
-Your Name
+
